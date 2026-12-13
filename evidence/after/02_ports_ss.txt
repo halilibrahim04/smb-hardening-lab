@@ -1,0 +1,4 @@
+Netid State  Recv-Q Send-Q         Local Address:Port Peer Address:PortProcess                                                 
+tcp   LISTEN 0      50           192.168.177.129:445       0.0.0.0:*    users:(("smbd",pid=11588,fd=28))                       
+tcp   LISTEN 0      50                 127.0.0.1:445       0.0.0.0:*    users:(("smbd",pid=11588,fd=29))                       
+tcp   LISTEN 0      50                     [::1]:445          [::]:*    users:(("smbd",pid=11588,fd=30))                       

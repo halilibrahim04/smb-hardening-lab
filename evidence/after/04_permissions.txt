@@ -1,0 +1,11 @@
+/srv/samba:
+total 12
+drwxr-xr-x 3 root root        4096 Dec 13 13:12 .
+drwxr-xr-x 3 root root        4096 Dec 13 12:21 ..
+drwxrws--- 2 root smb_finance 4096 Dec 13 13:01 finance
+
+/srv/samba/finance:
+total 12
+drwxrws--- 2 root smb_finance 4096 Dec 13 13:01 .
+drwxr-xr-x 3 root root        4096 Dec 13 13:12 ..
+-rw-rw---- 1 root smb_finance   35 Dec 13 12:21 butce_taslak.txt

@@ -1,0 +1,15 @@
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance/
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance/
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance/
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance/auth_write_test.txt
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|openat|ok|r|/srv/samba/finance
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|unlinkat|ok|/srv/samba/finance/auth_write_test.txt
+Dec 13 13:39:30 smb-lab smbd_audit[11910]: finuser|192.168.177.129|smb-lab|finance|disconnect|ok|finance

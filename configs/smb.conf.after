@@ -1,0 +1,44 @@
+[global]
+   workgroup = WORKGROUP
+   server string = SMB Lab Server (Hardened)
+   security = user
+   map to guest = Never
+   restrict anonymous = 2
+   usershare max shares = 0
+
+   # Ag ve port kisitlamasi (yalnizca Host-Only ve SMB 445)
+   interfaces = lo ens34
+   bind interfaces only = yes
+   disable netbios = yes
+   smb ports = 445
+   hosts allow = 127.0.0.1 192.168.177.0/24
+   hosts deny = 0.0.0.0/0
+
+   # Protokol, imzalama ve sifreleme sikilastirmasi
+   server min protocol = SMB3
+   server signing = mandatory
+   smb encrypt = required
+
+   # Erisim ve denetim loglamasi
+   log file = /var/log/samba/log.%m
+   max log size = 1000
+   logging = file
+   log level = 1 auth_audit:3
+
+[finance]
+   comment = Finans Departmani (Sikilastirilmis)
+   path = /srv/samba/finance
+   browsable = yes
+   access based share enum = yes
+   read only = no
+   guest ok = no
+   valid users = @smb_finance
+   force group = +smb_finance
+   create mask = 0660
+   directory mask = 2770
+   vfs objects = full_audit
+   full_audit:prefix = %u|%I|%m|%S
+   full_audit:success = connect disconnect openat pwrite mkdirat unlinkat renameat
+   full_audit:failure = connect openat
+   full_audit:facility = LOCAL5
+   full_audit:priority = NOTICE

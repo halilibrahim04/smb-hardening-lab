@@ -1,0 +1,15 @@
+Password for [WORKGROUP\finuser]:Departman ic kullanim test dosyasi
+getting file \butce_taslak.txt of size 35 as - (34.2 KiloBytes/sec) (average 34.2 KiloBytes/sec)
+putting file /etc/hostname as \auth_write_test.txt (3.9 kb/s) (average 3.9 kb/s)
+
+  .                                   D        0  Sun Dec 13 13:01:08 2026
+  ..                                  D        0  Sun Dec 13 13:01:08 2026
+  butce_taslak.txt                    N       35  Sun Dec 13 12:21:41 2026
+
+		10218772 blocks of size 1024. 4405924 blocks available
+  .                                   D        0  Sun Dec 13 13:39:30 2026
+  ..                                  D        0  Sun Dec 13 13:39:30 2026
+  auth_write_test.txt                 A        8  Sun Dec 13 13:39:30 2026
+  butce_taslak.txt                    N       35  Sun Dec 13 12:21:41 2026
+
+		10218772 blocks of size 1024. 4397728 blocks available

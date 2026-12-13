@@ -1,0 +1,12 @@
+=== 1. Anonim Paylasim Listeleme Reddi ===
+session setup failed: NT_STATUS_ACCESS_DENIED
+
+=== 2. Finance Paylasimina Anonim Erisim Reddi ===
+session setup failed: NT_STATUS_ACCESS_DENIED
+
+=== 3. Eski Protokol (SMBv1 / NT1) Baglanti Reddi ===
+lp_load_ex: Max protocol NT1 is less than min protocol SMB2_02.
+Protocol negotiation to server 192.168.177.129 (for a protocol between SMB2_02 and NT1) failed: NT_STATUS_INVALID_PARAMETER_MIX
+
+=== 4. Eski Protokol (SMB2) Baglanti Reddi ===
+Protocol negotiation to server 192.168.177.129 (for a protocol between SMB2_02 and SMB2) failed: NT_STATUS_NOT_SUPPORTED
