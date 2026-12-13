@@ -1,0 +1,25 @@
+/srv/samba:
+total 20
+drwxrwxrwx 5 root root 4096 Dec 13 12:21 .
+drwxr-xr-x 3 root root 4096 Dec 13 12:21 ..
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 backup
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 finance
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 public
+
+/srv/samba/backup:
+total 12
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 .
+drwxrwxrwx 5 root root 4096 Dec 13 12:21 ..
+-rwxrwxrwx 1 root root   47 Dec 13 12:21 eski_yedek.txt
+
+/srv/samba/finance:
+total 12
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 .
+drwxrwxrwx 5 root root 4096 Dec 13 12:21 ..
+-rwxrwxrwx 1 root root   35 Dec 13 12:21 butce_taslak.txt
+
+/srv/samba/public:
+total 12
+drwxrwxrwx 2 root root 4096 Dec 13 12:21 .
+drwxrwxrwx 5 root root 4096 Dec 13 12:21 ..
+-rwxrwxrwx 1 root root   32 Dec 13 12:21 duyuru.txt

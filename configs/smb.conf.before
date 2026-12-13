@@ -1,0 +1,34 @@
+[global]
+   workgroup = WORKGROUP
+   server string = SMB Lab Server (Insecure Baseline)
+   netbios name = SMB-LAB
+   security = user
+   map to guest = Bad User
+   server min protocol = NT1
+   server signing = disabled
+   smb encrypt = off
+   disable netbios = no
+   log file = /var/log/samba/log.%m
+   max log size = 1000
+   logging = file
+
+[public]
+   comment = Acik test paylasimi
+   path = /srv/samba/public
+   browsable = yes
+   read only = no
+   guest ok = yes
+
+[backup]
+   comment = Gereksiz eski yedek paylasimi
+   path = /srv/samba/backup
+   browsable = yes
+   read only = no
+   guest ok = yes
+
+[finance]
+   comment = Finans paylasimi (zayif erisim)
+   path = /srv/samba/finance
+   browsable = yes
+   read only = no
+   guest ok = yes

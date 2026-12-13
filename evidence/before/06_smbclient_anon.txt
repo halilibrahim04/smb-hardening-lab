@@ -1,0 +1,25 @@
+=== 1. Anonim Paylasim Listeleme (smbclient -N -L) ===
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	public          Disk      Acik test paylasimi
+	backup          Disk      Gereksiz eski yedek paylasimi
+	finance         Disk      Finans paylasimi (zayif erisim)
+	IPC$            IPC       IPC Service (SMB Lab Server (Insecure Baseline))
+SMB1 disabled -- no workgroup available
+
+=== 2. Finance Paylasimina Anonim Okuma ve Yazma Testi ===
+Departman ic kullanim test dosyasi
+getting file \butce_taslak.txt of size 35 as - (350000.0 KiloBytes/sec) (average inf KiloBytes/sec)
+putting file /etc/hostname as \anon_write_test.txt (7.8 kb/s) (average 7.8 kb/s)
+  .                                   D        0  Sun Dec 13 12:55:50 2026
+  ..                                  D        0  Sun Dec 13 12:55:50 2026
+  butce_taslak.txt                    N       35  Sun Dec 13 12:21:41 2026
+
+		10218772 blocks of size 1024. 4405976 blocks available
+  .                                   D        0  Sun Dec 13 13:01:08 2026
+  ..                                  D        0  Sun Dec 13 13:01:08 2026
+  anon_write_test.txt                 A        8  Sun Dec 13 13:01:08 2026
+  butce_taslak.txt                    N       35  Sun Dec 13 12:21:41 2026
+
+		10218772 blocks of size 1024. 4405972 blocks available

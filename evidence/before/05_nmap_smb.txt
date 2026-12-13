@@ -1,0 +1,63 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-13 12:55 UTC
+Nmap scan report for 192.168.177.129
+Host is up (0.00082s latency).
+
+PORT    STATE SERVICE     VERSION
+139/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+445/tcp open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+Service Info: Host: SMB-LAB
+
+Host script results:
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled but not required
+| smb-enum-shares: 
+|   account_used: guest
+|   \\192.168.177.129\IPC$: 
+|     Type: STYPE_IPC_HIDDEN
+|     Comment: IPC Service (SMB Lab Server (Insecure Baseline))
+|     Users: 1
+|     Max Users: <unlimited>
+|     Path: C:\tmp
+|     Anonymous access: READ/WRITE
+|     Current user access: READ/WRITE
+|   \\192.168.177.129\backup: 
+|     Type: STYPE_DISKTREE
+|     Comment: Gereksiz eski yedek paylasimi
+|     Users: 0
+|     Max Users: <unlimited>
+|     Path: C:\srv\samba\backup
+|     Anonymous access: READ/WRITE
+|     Current user access: READ/WRITE
+|   \\192.168.177.129\finance: 
+|     Type: STYPE_DISKTREE
+|     Comment: Finans paylasimi (zayif erisim)
+|     Users: 0
+|     Max Users: <unlimited>
+|     Path: C:\srv\samba\finance
+|     Anonymous access: READ/WRITE
+|     Current user access: READ/WRITE
+|   \\192.168.177.129\public: 
+|     Type: STYPE_DISKTREE
+|     Comment: Acik test paylasimi
+|     Users: 0
+|     Max Users: <unlimited>
+|     Path: C:\srv\samba\public
+|     Anonymous access: READ/WRITE
+|_    Current user access: READ/WRITE
+| smb-security-mode: 
+|   account_used: guest
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+| smb-protocols: 
+|   dialects: 
+|     NT LM 0.12 (SMBv1) [dangerous, but default]
+|     2:0:2
+|     2:1:0
+|     3:0:0
+|     3:0:2
+|_    3:1:1
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 24.91 seconds
