@@ -1,0 +1,10 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Secrets & Keys
+*.key
+*.pem
+.env
